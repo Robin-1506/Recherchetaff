@@ -1,38 +1,38 @@
 {
-  "derniere_collecte": "2026-12-22T12:59:31+00:00",
+  "derniere_collecte": "2026-12-23T12:42:48+00:00",
   "sources": {
     "france_travail": {
       "nom": "France Travail",
       "ok": true,
-      "date": "2026-12-22T12:59:31+00:00",
-      "nb_offres": 77,
+      "date": "2026-12-23T12:42:48+00:00",
+      "nb_offres": 84,
       "message": ""
     },
     "adzuna": {
       "nom": "Adzuna",
       "ok": true,
-      "date": "2026-12-22T12:59:31+00:00",
-      "nb_offres": 414,
+      "date": "2026-12-23T12:42:48+00:00",
+      "nb_offres": 409,
       "message": ""
     },
     "jooble": {
       "nom": "Jooble",
       "ok": true,
-      "date": "2026-12-22T12:59:31+00:00",
-      "nb_offres": 540,
+      "date": "2026-12-23T12:42:48+00:00",
+      "nb_offres": 544,
       "message": ""
     },
     "alertes_email": {
       "nom": "Alertes e-mail",
       "ok": true,
-      "date": "2026-12-22T12:59:31+00:00",
-      "nb_offres": 167,
+      "date": "2026-12-23T12:42:48+00:00",
+      "nb_offres": 169,
       "message": ""
     }
   },
   "recap": {
     "ok": true,
     "envoye": true,
-    "message": "Récap envoyé : 14 nouvelles offres, 0 relances."
+    "message": "Récap envoyé : 8 nouvelles offres, 0 relances."
   }
 }
