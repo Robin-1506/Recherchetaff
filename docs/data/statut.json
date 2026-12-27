@@ -1,32 +1,32 @@
 {
-  "derniere_collecte": "2026-12-26T11:58:13+00:00",
+  "derniere_collecte": "2026-12-27T12:08:59+00:00",
   "sources": {
     "france_travail": {
       "nom": "France Travail",
-      "ok": true,
-      "date": "2026-12-26T11:58:13+00:00",
-      "nb_offres": 75,
-      "message": ""
+      "ok": false,
+      "date": "2026-12-27T12:08:59+00:00",
+      "nb_offres": 0,
+      "message": "Toutes les recherches France Travail ont échoué. Recherche « product owner » en échec : Recherche refusée (code 404) : 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.\n"
     },
     "adzuna": {
       "nom": "Adzuna",
       "ok": true,
-      "date": "2026-12-26T11:58:13+00:00",
-      "nb_offres": 370,
+      "date": "2026-12-27T12:08:59+00:00",
+      "nb_offres": 412,
       "message": ""
     },
     "jooble": {
       "nom": "Jooble",
       "ok": true,
-      "date": "2026-12-26T11:58:13+00:00",
-      "nb_offres": 550,
+      "date": "2026-12-27T12:08:59+00:00",
+      "nb_offres": 544,
       "message": ""
     },
     "alertes_email": {
       "nom": "Alertes e-mail",
       "ok": true,
-      "date": "2026-12-26T11:58:13+00:00",
-      "nb_offres": 139,
+      "date": "2026-12-27T12:08:59+00:00",
+      "nb_offres": 136,
       "message": ""
     }
   },
