@@ -1,38 +1,38 @@
 {
-  "derniere_collecte": "2026-12-31T13:30:15+00:00",
+  "derniere_collecte": "2027-01-01T13:58:44+00:00",
   "sources": {
     "france_travail": {
       "nom": "France Travail",
-      "ok": true,
-      "date": "2026-12-31T13:30:15+00:00",
-      "nb_offres": 77,
-      "message": ""
+      "ok": false,
+      "date": "2027-01-01T13:58:44+00:00",
+      "nb_offres": 0,
+      "message": "Toutes les recherches France Travail ont échoué. Recherche « product owner » en échec : Recherche refusée (code 404) : 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.\n"
     },
     "adzuna": {
       "nom": "Adzuna",
       "ok": true,
-      "date": "2026-12-31T13:30:15+00:00",
-      "nb_offres": 364,
+      "date": "2027-01-01T13:58:44+00:00",
+      "nb_offres": 348,
       "message": ""
     },
     "jooble": {
       "nom": "Jooble",
       "ok": true,
-      "date": "2026-12-31T13:30:15+00:00",
-      "nb_offres": 562,
+      "date": "2027-01-01T13:58:44+00:00",
+      "nb_offres": 564,
       "message": ""
     },
     "alertes_email": {
       "nom": "Alertes e-mail",
       "ok": true,
-      "date": "2026-12-31T13:30:15+00:00",
-      "nb_offres": 119,
+      "date": "2027-01-01T13:58:44+00:00",
+      "nb_offres": 104,
       "message": ""
     }
   },
   "recap": {
     "ok": true,
     "envoye": true,
-    "message": "Récap envoyé : 8 nouvelles offres, 0 relances."
+    "message": "Récap envoyé : 5 nouvelles offres, 0 relances."
   }
 }
